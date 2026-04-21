@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voixverse Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔐 LOCK -->
+<div id="lockScreen">
+  <h2 class="red-glow">🔒 Access Required</h2>
+  <input type="password" id="passInput" placeholder="Enter Password">
+  <button onclick="checkPass()">Unlock</button>
+  <div class="spinner" id="spinner"></div>
+  <p id="errorMsg"></p>
+</div>
+
+<!-- ☰ MENU -->
+<div class="menu" onclick="openRules()">☰</div>
+
+<!-- 📖 RULES -->
+<div id="rulesScreen">
+
+  <div class="rulesCard">
+    <h2 id="ruleTitle"></h2>
+    <p id="rulesContent"></p>
+    <span id="pageNo"></span>
+  </div>
+
+  <div class="nav">
+    <button onclick="prevRule()">⬅</button>
+    <button onclick="nextRule()">➡</button>
+    <button onclick="closeRules()">Close</button>
+  </div>
+
+</div>
+
+<!-- 🌟 MAIN -->
+<div class="main">
+
+  <h1 class="glow">Voixverse Studio</h1>
+
+  <div class="card">
+    <input type="text" id="tgid" placeholder="Enter TG ID">
+    <button onclick="verify()">Verify</button>
+  </div>
+
+  <div id="formSection" style="display:none;">
+
+    <input type="text" placeholder="Name">
+    <input type="text" placeholder="Number">
+    <input type="email" placeholder="Email">
+    <input type="text" placeholder="TG ID">
+
+    <!-- AUDIO -->
+    <label class="upload">
+      🎧 Upload Voice Sample
+      <input type="file" accept="audio/*" hidden>
+    </label>
+
+    <p class="note">
+      First record your audio/voice sample from normal recorder then upload it.
+    </p>
+
+    <button>Submit</button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

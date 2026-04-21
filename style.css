@@ -1,0 +1,148 @@
+body{
+  margin:0;
+  font-family:'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top,#0f2027,#203a43,#2c5364);
+  color:white;
+}
+
+/* LOCK */
+#lockScreen{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:black;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+.red-glow{
+  color:red;
+  text-shadow:0 0 10px red,0 0 30px red;
+}
+
+/* SPINNER */
+.spinner{
+  width:50px;
+  height:50px;
+  border:5px solid rgba(255,255,255,0.2);
+  border-top:5px solid red;
+  border-radius:50%;
+  animation:spin 1s linear infinite;
+  margin-top:20px;
+  display:none;
+}
+
+@keyframes spin{
+  100%{transform:rotate(360deg);}
+}
+
+/* MENU */
+.menu{
+  position:fixed;
+  top:15px;
+  right:20px;
+  font-size:28px;
+  cursor:pointer;
+  z-index:10;
+}
+
+/* MAIN */
+.main{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+  text-align:center;
+}
+
+.glow{
+  font-size:28px;
+  text-shadow:0 0 15px cyan,0 0 30px cyan;
+}
+
+/* CARD */
+.card{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(15px);
+  padding:25px;
+  border-radius:20px;
+  margin:20px auto;
+  max-width:320px;
+  width:90%;
+  box-shadow:0 0 20px rgba(0,255,255,0.2);
+}
+
+/* INPUT */
+input{
+  width:90%;
+  padding:12px;
+  margin:10px;
+  border-radius:12px;
+  border:none;
+  background:rgba(255,255,255,0.1);
+  color:white;
+}
+
+/* BUTTON */
+button{
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  background:cyan;
+}
+
+/* UPLOAD */
+.upload{
+  display:block;
+  margin:12px;
+  padding:12px;
+  border-radius:12px;
+  background:rgba(0,255,255,0.15);
+}
+
+/* NOTE */
+.note{
+  font-size:12px;
+  opacity:0.7;
+}
+
+/* RULES */
+#rulesScreen{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.98);
+  display:none;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+}
+
+/* RULE CARD */
+.rulesCard{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(20px);
+  padding:25px;
+  border-radius:20px;
+  max-width:350px;
+  text-align:left;
+  box-shadow:0 0 25px rgba(0,255,255,0.2);
+}
+
+.rulesCard h2{
+  color:cyan;
+}
+
+#pageNo{
+  display:block;
+  margin-top:10px;
+  opacity:0.6;
+  font-size:12px;
+}
